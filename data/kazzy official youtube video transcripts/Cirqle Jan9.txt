@@ -1,0 +1,347 @@
+hello how are you great yourself yeah i'm good i'm good um nothing to complain so um all all
+good happy to hear it thanks so much for making time to meet with me today yeah anytime how how
+can i help um okay great well i'll just dive right in give you the lay of the land and why i booked
+this call today but um my name is tara i'm co-founder and creative director at or a digital
+marketing agency so we are a boutique digital marketing agency located here in montreal
+we specialize in brand strategy with a focus on performance marketing
+so our goal is to really create content that converts for our clients whether that's through
+optimized shopify stores um wordpress sites designed for lead generation acquisition
+we run a lot of social media content strategy and campaigns we do a lot of google ads email
+marketing seo some of the more notable partners that we've partnered with in the past are l'oreal
+paris brown shoes nhl air canada call of duty to name a few one area of our offering though that
+we don't feel quite confident about are the influencer campaign side of things so it seems
+like we haven't really cracked the code on how to get this right so um we're often blowing through
+client budgets not to mention the time that it takes to find the right influencer negotiate the
+contract put together the brief follow up on the actual post feedback and then sending them payment
+after it's such a long and tedious process and for it not to perform like we're lucky if we barely
+make one x and it's very frustrating right yeah so our my internal social team the metrics that
+we're looking at when it comes to influencers are things like likes engagements followers and it
+doesn't really seem to be the winning strategy when it comes to calculating the true value of an
+influencer like i'm not really sure like it doesn't seem to be hitting the mark in terms of
+like how do i know if i'm going to get a solid return on investment ad spend with this influencer
+yeah so yeah and then i found out that there were softwares out there that do this for you now so i
+did a deep dive on the space um i have a bunch of i mean i've i've done a few demo calls with some of
+your competitors already if i'm going to be transparent with you but my agency is very committed
+to getting this right we just onboarded a new client for 2025 they want to invest heavily in influencer and
+we can't afford like we need to get this right for them so i'm very committed to investing in a
+software we just need to find the right fit for us so that being said i'm going for you to uh
+tell me what circle is about and what you guys have to offer yeah for sure um so to give you some
+background i'm steve uh founder and ceo um of the circle we started as an agency and morphed into a
+software uh company late last year so we packaged all of our agency learnings into into the software
+platform uh we're a partner of meta tiktok youtube and shopify so those are also the
+integrations that we offer uh that means you're able to search for instance through the tiktok
+creator marketplace from within our platform okay um why clients love us is because we exclusively work
+with first party data we don't do any calculations like all of our competitors do uh so all of the data
+that you see is truly the data that is also visualizing the platform okay um so if you don't
+mind i'll walk you through a screen share um yeah yeah and then uh things should be able to come to
+life a bit better perfect um so this is effectively our platform i'm viewing it as crocs so this is really
+crocs uh account what you're able to see is for instance follower account average engagement but also
+average reach rate per post average impressions right what you're able to do here is you're able
+to search through our network of creators across instagram youtube tiktok and the tiktok creator
+marketplace you're able to use all the filters go ahead sorry quick question so how many influencers
+do i have access to on your platform 1.2 million is what we have verified data for but effectively all
+of the creators that are on the tiktok creator marketplace are also inside our platform okay uh the content
+on the influencer cards does it reflect real-time data as well yep everything okay great okay sorry
+continue i just wanted to i just had those questions no no good good questions just keep hitting me with
+questions otherwise i'll just keep going on thanks um so you're able to use filters right so you can
+filter engagement rate and different topics and countries and markets and audiences so effectively
+whatever you like you're able to invite creators for campaigns or add them to a list if you want to
+save them later uh you can also invite creators to the network okay to your circle right you mean
+yes yes which um a lot of our clients do because typically the starting point is that the client integrates
+their ad account into our software we pull in all their existing relationships that they've already built
+historically and you're able to reuse those relationships as well i'll get back to that in
+a minute interesting i haven't seen that before yeah um campaign so within campaigns we're able to launch
+like a campaign right a brief where you know in this case your products wanted to drive sales they wanted
+to do a paid campaign but you can also do gifting campaigns uh on instagram they want creators to produce
+two ig reels i don't know if your client or your clients integrate with chartify but we have an
+integration native integration with chartify so you can automatically distribute discount codes uh to
+create and we can also track them for you yes i will absolutely need that okay i have a few questions
+they're going quite fast and um the content here is really interesting okay do you offer integrations to
+amazon as well no not yet okay um right now i'm looking at how to create my first campaign right
+so is this is is any part of this process automated or it's like in need to go and fill out
+all of the details here right in terms of like my my budget for the campaign all that kind of thing
+you need to fill in some details but we have our ai that can write full-blown campaign briefs
+for you if you want is that in the tool yeah it's in the tool yeah yeah yeah so um and it's
+it's i'd say like i would use the ai all the time because it just it saves a lot of time but you do
+need to pick and choose like your campaign objective right if it's a paid or a gifting campaign
+um deliverables i'd say but all of this stuff is ai generated the stuff that you see right here
+do's and don'ts rent guidelines and then typically what happens especially for a business such as crocs
+they do a billion in sales they want a bit of control um over what goes out so you can go in
+and finish it afterwards of course right yeah yeah yeah exactly but once a brief is live just
+be careful with edits right once your campaign is live because if you edit the brief after it's gone
+live you have creators that sign in to a specific or they opt into a specific program and if you then
+change the rules it becomes super messy okay gotcha um and sorry and i just don't think i asked this
+question at the beginning so the platforms that you guys work with tick tock youtube instagram
+anything else facebook and facebook okay great yeah um and the funny thing is we for instance work
+with amazon but we don't have access to their api yet um so um product incentives like if your client
+wants to offer a product incentive super important definitely do it and you can also ask questions to
+creators as they onboard into the program before you contract them you can ask them questions
+like think think like what's your shoe size to what's uh you know color of your hair or whatever
+like makes sense to ask uh you can essentially crowdsource some creativity targeting so in this
+case crocs want to turn women in the united kingdom and two other markets between 18 and 40 in the
+beauty fashion and lifestyle space the brief is then created and it's been shared with the creators
+that match the filters in that brief uh there's some sample content that's also for preview and
+then effectively your creators come in and they opt into your brief okay now the great thing i have a
+quick question sorry i interrupted you i hope you don't mind um no no so the process that i've been
+seeing early with some of your other competitors is kind of like you find your invest your influencers
+and you create a list and then you create your campaign is this you create you put all the details of
+your campaign and then your software will suggest influencers based on your demographic and who the
+campaign is targeted for is that what you're telling me yes but uh the route that you just you described
+that's also possible oh interesting but so but there is this option where i don't even have to spend time
+searching for influencers your software they'll come to you they'll come to you i really like that
+yeah and the best part is this so for some creators we have roas data so this creator has achieved a
+9x roas on average across previous campaigns in our platform oh wow that's excellent because that like
+as i mentioned earlier we're very performance marketing driven we're all about data exactly
+that's exactly what i saw i saw i saw you work with one of my favorite shows as well yellow stuff
+oh yeah yeah did you watch the new season yes no not yet i need to but it's it's high on my list
+yeah i'm sorry i went a bit too fast so there's this button here show ai recommended creators and what
+this does is it automatically suggests creators based on your campaign goal right so for crocs they wanted to
+drive sales so we automatically suggest creators that have a high roas okay you can also see that in
+this case the creator accepted the invite for crocs to join this campaign and the amount that the
+creator was contracted for sorry i have another question yeah the roas is based on previous campaigns
+that have been done through your software right correct correct i understand where that data was coming
+from yeah no uh it's only through like our previous campaigns okay um what you're able to do is
+you're able to accept and contract the creator or negotiate a counter offer wow the counter offer is for
+the two ig reels for a 90 day paid licensing right that means so with paid what we're referring to is paid
+social you have 180 day organic licensing right and you can say well 1880 bucks is too much but i'm willing to
+to work with you for 1500 bucks and you can also put in a ceiling all right so you can say if the
+creator then comes back as part of that rate negotiation for 1700 or anything underneath
+automatically contract him or saves you a lot of time and a lot of costs i like that a lot
+yeah it's it's really a great feature you can favor creators right so you can add them to your list
+you can shortlist creators um so i'd say almost everything here is like um you know there that
+you need you can also filter by creator rate so you can say give me everyone between a specific rates
+range and then the uh platform will automatically apply that filter for you i love that are we able
+to open up one of these influencer cards and look at all the performance metrics that you guys have
+and you also have data on their audience as well yes so this is the audience data that we have uh
+country age and gender demographic okay uh again we only work with first party data right so maybe some
+of the competitors have shown more data but then it's purely because they're scraping information from
+the web which is a illegal and be not something that we would ever support okay um with audiences i do
+have something nice but i'll also get back to that a bit later okay contracts are automated through
+the platform you can see the status of the contract whether it was signed when the contract was sent
+when it was signed how long you have a license and if you saved any money in rate negotiation
+you can export all this data in a csv and you can also see the total amount total amount saved and
+the total amount that we're going to send you an invoice for which is also automated through the
+platform shipping we integrate with codify this so that's one but we also verify addresses and we
+integrate with all the major shipment carriers worldwide so the only thing you need to do is mark
+product as shipped inject the tracking code and then we effectively keep you guys and the creator uh
+informed about where the product is whether it's been delivered to what address etc etc can we do like
+sometimes we do with some of our past influencers we'll do gifting as well as paid
+are they okay so we can do both of that in this okay yep yep definitely um most of our clients do
+both gifting and paid so um they typically run it in parallel or in tandem it's it's up to you guys
+once a product has been received the content goes into our content approval system that the creator has
+created for the client um you guys can pre-approve it uh get feedback you can even see what it looks like as
+an ad and if it hits the save zones oh wow interesting right so especially yeah if you're running an ad
+a lot of traders like to put a link here um and um it interferes with the um the platform policy of the
+social networks wow you know what i haven't seen this feature yet that's great i love that
+yeah yeah it's no it's a super neat one and also you have the different app placements right so
+if you have one ig real you can effectively syndicate it across nine different placements within the face
+book ecosystem wow and that's effectively what you're able to see here and that's why most of
+our clients they work with ig reels because you can then use that as a story etc etc i really like
+this user interface of the platform it's it's really great thank you yeah we invested a lot of time in
+uh in it uh to to get it right and like i said we used like all our agency learnings ourselves into this
+so we i think we worked there for about eight years to be honest a long time wow question for
+you so do you guys offer yeah i know a lot of your competitors do this they offer two models they offer
+the self-serve or they offer an agency style model where it's like you you're i don't know if it's ai
+will do it because it seems like you have a lot of ai integrations which i love but um or a human team
+that puts together campaign like you can put to say that this is the campaign that i want to do and then
+your team will bring it to life in the sense of like they'll pick the influencers they'll do the
+outreach they'll do the negotiation they'll bring it to life it's just they'll send to me approvals
+and then performance metrics after is that an option or is it just self-serve for you guys
+no it's it's an option it's just like we have different pricing tiers right so you can use a
+software starting at a thousand bucks a month like 30 self-serve and then it goes up to eight thousand
+uh bucks a month um so it it kind of depends on what you want right but i'll share the pricing
+options after that'd be great okay amazing thank you yeah um content and content tracking so there's
+two things you can see with this orange like bubble as well if you add if you're running an
+app with the content but also throughout the funnel what the performance has been from an organic point
+of view uh i'm not sure if you can see it but it's pink here and also from a paid social point of
+view interesting um which is super interesting because if you scroll down a bit further you have
+a full-blown overview of wow every single metric right split across organic and across paid can you
+go down again through some of these other stats yeah thanks acquisition and this is also how you
+opened your conversation you're not seeing a lot of revenue or performance come from organic
+the reason is because across our network um of influencers organic read trades have dropped
+to about five percent right so if you have 63 000 impressions on a piece of content
+and someone sees it once and on most pieces of creative you can't even add a url how are you able to
+drive any revenue if you add paid social budget you're able to increase the ad frequency you're able to
+go into different feeds you're able to access the audiences of the creator programmatically so we
+can add those audiences to the ads manager of the customer and that's effectively how you're able to drive
+real results right so all the way through the funnel um and that's why a lot of clients love using our
+software as well because it connects the dots between your organic influencer program and your paid social
+influencer program wow i'm really loving this yeah um performance so this full-blown performance cockpit
+again split across organic in pink so this is typically what happens with organic right you have
+a big push of content that goes live and then it drops big push of content and it drops if you add paid social
+this is what it does right so you can effectively scale performance um all of the revenue you're able
+to track and trace as well zero euros in organic revenue 167 000 euros in paid partnership ad performance
+so this was a campaign on instagram the um the terminology that meta uses for an influencer ad is a
+paid partnership ad so that's why we also use that same terminology interesting okay i like that a lot
+um so this is campaigns um if your clients plugs in their ad account or you guys plug in the ad
+account of the customer into the software we're able to pull in all the content that any creator ever
+attacked the brand in and you're able to see if you're running an ad with it but you're also able
+to see what the performance has been wow interesting um we have ai recommendations so you can also use
+content recommendations which is very very nice you can filter right so you could say give me highest
+ROAS content so this was on tiktok 22 ROAS 20 ROAS this is a 33 ROAS on instagram so you have some some
+crazy stats i love that um can you show me an example of how the ai recommendation works i'd love to see how
+that because that's something i've never seen before in any of the other softwares yeah for
+sure um so these are for instance two pieces of content that consider turning this organic content
+into a paid ad uh reason why is that there's a high organic engagement rate of 34 percent the reason
+why we recommend it is typically if we see a high engagement rate it typically translates into high volume
+of sales um other recommendation considering changing the content format of this ad it's probably to
+support different ads types and ad placements uh so these are just two of the examples that that we
+have uh but there's there's a lot more uh crocs has implemented most of them can i see some of the others
+i can show them actually it's a it's a good point because they've already been applied um
+but there's about 20 or 25 different um recommendations that the ai makes wow that's
+crazy yeah okay it's also stuff like consider taking this content into tiktok if it was produced on
+instagram and vice versa consider slicing it in different variations um you know so it it's yeah
+a lot of different options so as i'm working through my campaign it'll start analyzing all the stats and
+it'll give recommendations based on how things are performing and my demographic yes interesting
+yes okay i absolutely love that that's fantastic how long has circle been around for
+uh 10 years 10 years oh yeah you mentioned being in the call okay great yeah yeah we have also something
+called ads and app permissions this is really cool because um sorry someone's knocking on the door but um
+um within ads and app permissions you're able to programmatically access the uh partnership
+permission with every creator so that means the permission for you guys to run an ad with a creator
+after the ad account has been integrated now you can see crocs is a lot of different ones right and what
+you're able to do is you're able to see ad spend but also the revenue and the row ads but you're also
+programmatically able to request a pay partnership permission for creators that you don't have a
+permission yet with to run an ad um so this again because of our partnership with meta this is done
+programmatically so you're able to identify ambassadors and you're able to request to pay
+partnership permission because in most instances a lot of clients have content they just don't have
+their permission to run an act with the creator through their account and that's effectively what this does
+wow that's also incredible i haven't yet to see that yeah second which is super cool and this kind of
+answers your questions uh around audiences yeah for every creator that you contract through the platform
+we automatically add two audiences to the platform and into your the ads manager of the customer
+these are look-alike audiences of the followers of the creator so you can programmatically re-target
+those audiences using the software wow okay um this is super valuable stuff right because it helps you
+like expand your entire network you can create look-alike audiences or custom audiences with the
+click of a button yeah i'd love to see how this works looking like audience so yeah you have here create
+look-alike you click on it create look-alike you do the different ones and then you can filter for any
+market that you want to create the look-alike audiences in and then you hit create look-alike
+audience and then it's created that's insane okay i love that um creating campaigns so creating full-blown
+ad campaigns in your platform within uh our platform you can create ad campaigns on facebook
+and we automatically pull in the attribution settings from your account into the software
+okay great right so you can see that your friends have your campaign and you have your ad sets you
+can create different ad sets we've pulled in all your attribution settings um you can target specific
+locations you can target the audiences again of the creator you can choose manual or advantage plus
+placements you can assign a budget you have your attribution settings um and then you pick and choose
+all of the creators that that have been produced for you right so you can again see the preview uh you
+would say okay click click click and then you have your different sorry can i go into the card before
+select so i can see some of the details about them yeah so what you're able to do is you're able to
+view like this information um when you click on the card okay can i go i just see you need more i'm and
+then am i able to look into her profile after as well not from here no not from here um you are able to
+click on their instagram profile right from within the platforms if i click one of these i go to their
+instagram profile automatically but not like the profile it's actually a good suggestion we we can add it
+um okay and then okay no go ahead this is great so these are all the this is what ai recommends in
+terms of like what soft what influencers i should use for this campaign no this this is just content
+that has been produced for crocs in the campaigns that crocs has created okay right so i'm i'm effectively
+what i'm doing here is i'm creating a full-blown ad campaign on facebook instagram from within our
+software using all the content from the influencers that was produced for me all the audiences with
+the different like campaign goals i can extend the lifetime of that content by well oh anything
+wild okay i see what you're saying yeah that's incredible so that's why i have the different ad
+sets as well right so similar as you within within metas you would like create an ad campaign i can do
+that but from within our platform so it's a lot faster and you don't need to yeah go through those
+annoying drop downs and whatnot incredible okay love that um and then we pull in all your ad campaigns
+regardless so all of your campaigns so you know again this is crocs so they do a ton of work you can
+see like the optimization so they do lead campaigns they do sales campaigns you can see how much revenue
+has been brought in bro as cpm cpa what the ad spend was total amount of impressions across every
+single campaign that they're running okay i love that that's exactly what i'm looking for
+amazing uh what's super important is integrations so some clients they have different ad accounts by
+market so this is crocs friends and then they have you know the ad accounts connected crocs uk
+uh both tiktok and meta you can integrate with shopify so those are the different options it is
+key to making sure that you're not running your data in different silos uh and also that you're able
+to scale performance um so i'd say it's almost a starting point to you know drive through influencer
+success and and have the ability to scale wow honestly i have to say that this is the software that i'm
+really even the most blown away by like the metrics that are offered in some of the ai animations and
+the suggestions are and the integrations are next level i haven't seen that yet yeah no we like i
+said we worked like blood sweat and tears so um uh yeah we we've just gone into the market with this
+and it's it's been it's been a really great ride so far so and there's so much in the pipeline that
+we're releasing that i'm pretty sure that you'll be super excited about um yeah no i'm definitely loving
+it you'll send new pricing after this call for both options right like the agency side of things
+can in in terms of the agency side of things like how is does the software integration look the same
+like what is that like in terms of like that experience yeah to give you an example so uh
+here let me pull up an agency so superheroes is an agency and they work with us across polaroid
+hinge lenovo and momentum right and they can just switch between the different brands and then they
+can pull up all their different campaigns oh interesting okay i love that right and then i can
+switch again to another brand so you can also onboard um different people within your team into
+different areas of the platform does the pricing include seats or is it just like i can just have
+one login and then everybody can use it and then manage our different client accounts that way
+it has seats and brands um right so if you add more brands there's effectively a fee that that is
+added um same with the amount of seats yeah okay um how does the onboarding process look like like
+when we get started do we have access to a customer support team who's going to give us a thorough
+training on how to use the software and all features yeah you have an onboarding session depends
+with it on like what plan you pick but uh all the agencies they they almost all get like an
+onboarding experience it's about 19 minutes uh so it's pretty deep dive also to make sure that
+everything is set up in the right way especially with the first customer it's important that you do it
+right uh so we'll we'll be pretty hands-on uh and once you're running i'd say the software is pretty
+seamless and self-explanatory do you guys have a customer support team
+yeah yeah we do yeah so they do this all the day all yeah day night okay great um is there a minimum
+contract yeah um so yeah it i mean it also depends on the volume of contracts right so if you say well
+hey steve i have about 10 clients that we can bring that can do you know x amount of revenue then we can
+look into how we can help you guys manage or execute it uh so if we're an extension of your
+team um so again it depends on on like how much volume you have okay and but when i say minimum
+contract i mean like minimum contract in terms of like the using the software so you have to sign
+it for a minimum year six months is a month month yeah no it's it's annual annual agreements um like the
+plan where we can offer it it starts at about 4k a month um and then you get more support on the 8k a
+month uh plan okay interesting i'm also looking at this idea of possibly having the software kind of
+offload as much work from my social team as possible perhaps even even removing a team member so earlier
+in call i mentioned kind of like a lot of your competitors offering the self-serve in this agency
+model where you kind of go in and you help to kind of run and manage the campaign and you just come back
+to us with performance analytics and and we come to you with budget and like what we had in mind you
+can have a specialist on your team kind of even enhance our campaign or add their ideas is that an
+option and if so like what does that price look like as well you said you could send that to me
+yeah so the the interesting thing is we used to do this all the time like back in the day and the
+reason why i built the software is to effectively enable you guys to do it okay having said that we do have
+team members who do this all the time but it'll you know like where the responsibilities are around
+like performance and driving performance successfully and what that looks like uh because yes we can work
+with budgets but performance really depends on a lot more factors than budgets right also creators and
+and how paid is being used and how that needs to be structured so we typically try and stay away a bit from it
+um okay no worries i just want something i need to think about okay if it's not an option no words i
+just had to ask of course um that that brings me to my next question i wanted to know let's say i'm
+creating a campaign and you mentioned that your software will suggest influencers is there any kind
+of guarantee that these influencers will perform well for me like i know they're using past data
+um but is there like how confident am i knowing that this campaign will perform well um based on a
+recommendations like is there any kind of guarantee there's no like confidence level or guarantee
+level what i can say is that if you only run influencer campaigns organically you won't drive
+any results you need to add paid social budgets to the programs that will be the only route to success
+if you do that and you work with recently sized brands yeah the influencer content in nine out of
+10 cases outperforms the brand's own content interesting okay right so we have like averages
+and average benchmarks like we typically see a 40 higher roas on average and a 19 lower cpa
+uh and the reason is because if an influencer promotes another brand it just it just comes across
+stronger as if you know in comparison to the brand promoting themselves and saying oh you know we're
+nike and we're nike and we're great uh that's different so influencer assets almost always
+outperform brand assets okay gotcha yeah um i have two last questions for you i know we're a little
+bit over time do you have another like five minutes for me yeah yeah i do okay great appreciate it um
+really loving what i saw today on the call i wanted to ask you what do you feel like i i already have an
+idea but in your eyes what is your best unique differentiator right now versus others in the space and
+how do i best sell that to my team just want to make sure that i caught everything if there's
+nothing anything that i missed um yeah the honest answer is it's actually quite a lot uh
+right it's truly end-to-end and and the hard thing is like uh in the industry everybody describes
+themselves as end-to-end and you know one influencer platform to to do it all but this is truly it
+like one platform that unites organic influencer marketing and paid social influencer marketing
+with uh a data warehouse that exclusively uses first-party data and not third-party data
+with super powerful ai to make recommendations that are unparalleled to anything else
+uh and probably the easiest to use interface there is in the market great okay that's the impression i
+had on the call i just wanted to see if there's anything that i missed um and then the last thing if i
+were to sign up as a client of yours is there anything that i can expect on the roadmap for
+2025 so if our agency is going to invest in the software like this i just want to make sure we're
+using the latest and greatest um so i'd love to hear from you in terms of what i could expect
+yeah it's it's largely around automations right so automating a lot more of the manual work than what
+you already saw right ai right now it can write a campaign brief for you it makes recommendations but
+there's a ton more that that we're able to do uh that we've just started just to scratch the surface
+on um second um well i mean think a bit about like ai agents but for influencer marketing right so
+once you've established a certain habit and we understand like oh this client works with these
+types of creators all the time uh these are the questions that pop up then effectively automations
+around answers that you guys give all the time so you don't need to redo that every single time or
+automatically adding creators into your paid marketing program if they have a certain threshold of
+performance um we're trying to isolate incidents and cases which we see happen the most right now
+across our customers um so so that's one automations two is more integrations right so for instance adding
+snapchat uh pinterest deeper integrations with youtube um and doing the same trick there being
+able to take one piece of content across tiktok and syndicate it into five different social networks
+at the same time uh and then an even better user experience so i walk you through like an experience now
+um we still see there's a few things missing uh that we'd like to add one thing is mostly around
+messaging so having one inbox where you can message all your creators across multiple campaigns
+that's pretty high on high up on our roadmap um so yeah that's the work to do i can i'm happy to
+share our roadmap with you uh for any feedback i would love that actually is it possible to share
+that along with pricing yeah of course happy to well amazing yeah i love this call steven thank you
+so much for making the time anytime anytime um let me know your thoughts after like looking at the
+pricing and yeah super keen to to work together and see what's possible and how we can help you guys
+okay great um if you can get that out to me this week that would be great and if you can follow up
+up by mid next week i would really appreciate that i'll do that for sure thanks so much tara amazing
+thanks steven take care bye bye

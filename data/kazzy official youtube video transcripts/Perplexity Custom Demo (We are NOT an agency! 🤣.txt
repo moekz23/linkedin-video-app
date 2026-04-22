@@ -1,0 +1,81 @@
+Hey, Roman. Roman, I hope I said that correctly. Look, I had to send this video to you because
+A, Perplexity is our favorite startup and it's one of our inspirations in our company. So it's
+amazing that we're connected to you. But I have to also mention one thing. You mentioned that
+you tried influencer marketing with another company before and it didn't work out well,
+and you wanted to try this internally before going back to an agency. So first of all,
+we are absolutely not an agency. We're a software tool that can be used by your internal team and
+should be used by your internal team. Just give me a couple of minutes. I want to show you the tool
+very quickly and I will prove to you that this is not only not an agency, but it's something that
+every internal team should be using. I was an influencer myself with a million followers and
+I've managed some of the largest creators and brands over the last eight years. And we built
+this tool specifically for your internal team. And I hear it all the time that agencies don't work out.
+It makes sense. Our tool exposes agencies and our customers have fired their agencies because of
+what our tool does. So I'm on your side in terms of against agencies. I'm going to show you how quick
+and easy it is to automate the influencer marketing for your internal team and have them connect to the
+most profitable influencers and save hours and hours of their day doing so. So here's a very quick
+demo. This is so cool, man. I love what you guys have built. We use it all the time. So we put
+perplexity.ai into our software. We hit analyze with AI. And then we've tracked thousands of campaigns.
+So we've tracked thousands of influencer campaigns in terms of their revenue. And we've analyzed how
+those audiences behaved in the most successful campaigns. Meaning, how do they comment? How fast
+do they watch the entire video? How are they liking versus disliking? There's so many different data
+points that we've been able to analyze. And this has allowed us to create our own models, our own
+prediction model to find those influencers that have the highest likelihood of converting their
+audiences in terms of signups, new users for perplexity, purchases if you have a paid product,
+and anything that's really ROI driven. So our software finds keywords based on what represents
+your brand. In this case, AI automation, perplexity, AI search engine. And then it goes to either
+Instagram, YouTube, or TikTok. In this case, this is YouTube. Finds influencers that make this kind of
+content. And then again, as I mentioned, we've analyzed how the audience behaves in the most
+successful campaigns. And we give them an audience score. And then we give them a price based on what
+we think that they're worth. So I'll give you an example. Everyone knows Matt Wolf. Let's go to this
+one. AI coffee break with Letitia. So let's look at this channel. This channel tells us the AI summaries
+explains complex AI research papers in a digestible manner. Okay, cool. So it makes this is very,
+very AI based content. Now we can find influencers that are just more like general AI content, AI
+workflows, AI tools like Matt Wolf. But let's say we want it your internal team wants to work with this
+creator. So all they do is they hit add to campaign. They click test, test campaign, they contact,
+suggest email, our AI is going to actually personalize the email, and it's going to reach out to the
+influencer on your behalf. It'll say, I love your content, especially complex AI concepts.
+What's your price? We're interested in working together, right? So your team would be using this
+internally, and they would just click create email. It links directly to your Gmail to make your
+efficient, your workflow way more efficient. And then it sends it to the influencer. We get connected
+to emails. And then once we find the email, the system goes to an API for like a bounce rate
+or a bounce tool to see if the email is going to bounce. If it doesn't bounce, it gets sent from your
+email from your domain. The influencer responds, he says, hey, Roman, I want 2000 bucks for my for
+my deal, right? A lot of especially AI is overcharging. Our tool is going to detect and overcharge
+because one of the big problems is that influencers constantly overcharge. So our software is going to
+detect this and it's going to give this to you so that you can make actionable. You can be actionable
+with this. A lot of our users are doing this. They literally just they they they screenshot this and
+they send it to the manager or the influencer and they say, look, I have a tool that's pricing you
+at a $25 CPM, which is pretty generous. Unless you can explain to me why you're worth 30 times that,
+which they can't explain it because they're not worth it. Then you tell them we can't pay you this
+price. So not only is our tool going to automate your outreach, not only is it going to automate your
+discovery, but it's going to ensure that you don't overpay for these influencers, or at least it's
+going to flag it for you. So it also reduces the ad spend that you have per month. So my whole philosophy
+is to be against agencies because agencies overcharge all the time. So the reason why I mentioned at the
+beginning of this video is that our customers are firing their agencies is because their agencies are
+pricing these absurd prices. So they're putting on an additional 50 or 100% on top of the price of the
+influencer already. So again, I'll repeat, we are absolutely not an agency, we can help you when it comes to
+communication with the influencers or payments, because we do payments through the platform as well. But we're
+not an agency, this is a tool that you guys would use. The beauty of our tool is that it gets smarter over
+time. And what I mean by that is, I can give you a deeper dive into the product, how we determine this
+price, we analyze different data points, like, how is the audience engaging? Like, how are they commenting? How fast
+are they liking the video? How much of the video are they watching? And all of this is tested to see its
+relevancy in terms of the conversion, because we own the pixel. So we have a pixel which tracks
+everything. It tracks the signups, like we work with B2B companies now, B2B SaaS and AI, like Copy AI
+and SpyFu and Rival Flow AI and Wombo. So we have a lot of experience working with AI companies where
+we've had to customize the ROI, meaning it's not a sale of like buying clothing from an influencer,
+but it's signups to perplexity, or the number of visitors to perplexity.
+And all of this data, the important thing, all of this data gets funneled back into the engine,
+the pricing engine and the recommendation engine into the software, so that the tool starts to
+suggest influencers that are going to have the highest likelihood of success, because it's
+learning off of the performance data. So I could dive deeper into a product call. I think what you
+would love also is TikTok virality scores, because we can try and predict when an influencer will go
+viral and only have you pay a couple hundred bucks to get millions of views. We've already done this
+to a few brands, and I'd love to show that to you as well. Anyway, I would love to give you a full
+demo. And if you guys want to even use this tool just for your internal team and see how you like
+it, I don't do that for any other company. But for perplexity, I'm more than happy to do so.
+So I will put my money where my mouth is that this is a tool that your entire team would love to use.
+I'd love for you to check it out and try it yourself. And again, I'm going to say it one
+more time. I love what you guys have built, and we're using it for inspiration internally as we
+build our own AI assistant chatbot. So yeah, give me a chance just to show this to you, and hopefully
+we get to work together. But this is exciting, and I hope you watch the entire video. Thanks, Roman.
+Thank you, Roman.

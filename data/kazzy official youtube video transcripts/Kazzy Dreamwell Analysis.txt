@@ -1,0 +1,40 @@
+Hello, I'm going to give you a demo of Dreamwell, and I'm going to give you the story of Dreamwell
+and how we got to where we are, traction on customers, which has been extraordinary and
+very, very, very overwhelming this month on how bad people need this product. But let me just get
+right into it. So Dreamwell is a software that uses AI to help brands cut their influencer costs
+and make as much revenue as possible by predicting the performance of creators.
+Put it simply, we like to help companies slash their ad budget and make sure the money is only
+going to the best creators. And we're going to show you how we do it better than anybody in the
+industry. So before I do that and get into the product, very quickly, I used to be a YouTuber.
+And this is actually a pitch we gave at Nike, Nike's headquarters in Beaverton, Oregon, which we ended
+up winning that competition for most innovative software. And now we're part of the program
+working with them. And I'll tell you about that in a bit. But the story I gave them, the reason I'm
+bringing up the Nike thing is because I told this story over there, which is I was a YouTuber,
+I fell into this industry by accident. Okay, I actually loved making content. And I started
+working with creators. And then I worked with brands. And I started noticing the problems in the
+industry, which is this, you pay a lot of money, you don't get revenue, right? Or you spend half a
+million bucks, you only make a quarter million. This happens when influencers overcharge or they
+underperform. That's it. And we can detect both of these. So over the past seven years, I've tracked
+the revenue from all of these influencers I've worked with hundreds and hundreds. And I've looked
+at thousands of deals over the past seven years, probably more because I've worked with agencies
+and I've seen all their data. And basically what I'm trying to get at is I've been mapping out
+the content versus the revenue from the influencers, the statistics. I was studying
+the audience behavior, how they comment, how fast they comment, how many views they get in the first
+24 hours, how many of those views on YouTube are subscribers because those guys affect the revenue
+that you can generate as an influencer for a brand. Basically, I was mapping these out on Excel
+sheets manually. And I started to find patterns. I started to recognize which influencers overcharge,
+which one's undercharge for arbitrage, and we bake that into the software. So I'm now going to give
+you a preview and a demo of the software in terms of how we got here. But I'm so sorry. Before we get
+into that 30 seconds more, we called every competitor in the industry, all the big ones. There might be a
+couple that we didn't do because they're new. And what I did is I actually had them run me through
+their product, their demo, right? So I got to see their product to see why are they not solving this
+problem? Because every brand I talked to hates these companies because they get poor results.
+So I started seeing their product. They would show it to me. I was like assessing it. I would ask them
+all specific questions. And then I talked to the employees of these companies, the ex-employees
+and the ex-customers. So this was probably hundreds of hours put into this because of all the calls that
+I did. Because I wanted to understand, what is our industry getting wrong? This is a $21 billion industry.
+It was $16 billion last year. So it's exploding, right? Companies are doubling their budgets sometimes
+for influencer marketing. But a lot of companies are getting terrible results. So I had to study the
+industry to understand what was going on. So I took all of this with my engineer and co-founder.
+And we looked at the industry. We built the best product possible. I said, guys, we cannot do this.
+Influencers cannot do this to brands that we work with.

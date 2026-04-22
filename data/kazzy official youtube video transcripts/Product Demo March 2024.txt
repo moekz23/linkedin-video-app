@@ -1,0 +1,113 @@
+Hello, potential Dreamwell investor. Welcome to the data room. My name is Kazi, CEO of Dreamwell.
+I'm going to give you a very quick product demo of Dreamwell software. So this is a platform that
+connects brands to influencers through AI, and we try to connect them to the most profitable
+influencers to increase their ROI and their revenue. So let's pretend we're Bose headphones,
+for example. I'll give you the perspective of a company looking for a creator. So all we do is
+we put the URL to our website and we let the system do its thing. What is it doing? It
+determines keywords that represent that brand on its own, just from the URL, sound quality
+comparisons, best headphones for personal use. And then it goes out, it being the software,
+finds influencers in that category. So let's say YouTube, Instagram, TikTok, and it gives you
+influencers that make that kind of videos based on this keyword. And then it gives you influencers
+that have a high audience score. So an audience that has a high purchasing intent. Now let's explain
+to you how we even got to that. Let's just look at one example with a high audience score. So over here,
+we have this channel, Parlogram. AI is transcribing a description on its own to tell us what the channel
+is about instead of having to go through the videos. This YouTube channel is all about Beatles
+and their music. Parlogram creates content for Beatle fans. So it's music centric, essentially.
+And Bose are headphones. That's the example we're using. So what are we looking at here? So we've
+reverse engineered the most successful campaigns in influencers, influencer campaigns, because as you
+know, I was an, or if you don't know, I was a YouTuber with half a million subscribers and I managed
+some of the largest influencers. And we took, we used to track the revenue on campaigns. We've
+taken the most successful campaigns. We reverse engineered them to try and find patterns on how
+the audience was behaving. Like were they liking the video a lot? Were they commenting a certain
+sentiment, positive, comedy? And we took all of this data and we created our own formula, which allows
+us to determine the value, the ad cost of this influencer. Because an influencer is only as valuable
+as their ability to influence their audience. That's why they're called influencers. So the
+formula for the price is made up of five individual formulas. Now these formulas, without getting too
+technical, loyal views, for example, might be, this person has an amazing loyal view. Look, the ratio
+from his views to subscribers is almost one to one, which is, it's unheard of. Usually it's a 10%. So
+meaning 50,000 subscribers, if you got 5,000 views or 6,000, that's healthy. This is absurdly high,
+very, very high. So this is a good influencer to work with essentially. And we can find these for
+creators literally just by using the URL. These variables here are constantly being tested because
+it's a machine learning algorithm that tests to see what the impact is from these different category
+of data points to the bottom line. Meaning it's seeing what's the impact on revenue that these data
+points have because we're able to also track the performance of, of deals. So we have a first party
+pixel, um, a custom pixel with first party data. I apologize. We take the revenue. We look at clicks,
+visitors conversion. This is obviously live. So this isn't a real company. I just created it.
+And we see all of the performance data in the software. And then we're able to determine,
+okay, was this influencer, uh, profitable for bows? Were they not? And then the price,
+uh, can adjust accordingly based on the performance data. Because when you get new data,
+when you get performance data, the, the, the influencers should now, or the system now learns
+more about this specific brand. Okay. These influencers worked well. These ones didn't let's
+tweak the recommendations. Um, now let's say you want to work with an influencer.
+Let's just click this person. For example, uh, look at that music, music, perfect, perfect.
+Um, perfect influencer to work with for bows, for example. So you want to add them to a campaign.
+Let's just add them to bows, bows campaign test. Okay. So we added them to a campaign. Let's go to
+campaigns. You find them here. So now a brand can launch a campaign directly from the platform,
+but not just that we also automated outreach. Check this out. When, when the brand wants to know the
+price of the influencer to start working with them, we can automate the email creation, the outreach.
+So just by clicking a button and it'll actually personalize the email. So I hope this finds you
+well. I want to reach out and express my interest in sponsoring your video. I love your stuff,
+especially stereo equipment. So it'll actually contextualize the, the, the, the outreach email
+on its own. You hit create email. And then when the influencer responds, either you can put the
+price or they put the price themselves for how much they want to charge for an ad. Let's say they
+charge a thousand. Now this is where our big part of our bread and butter comes in. We help brands
+avoid overpaying for a creator. Check this out. Our recommendation is 472 bucks, right? The quote was
+a thousand. So we're letting the brand know right away, Hey, this is 112% higher than a recommendation.
+And what this does is it helps brands avoid overpaying for influencers, which we've seen
+and the, the current customers we have now, and just doing this for seven years, almost every
+single influencer is overcharging, meaning they're not able to generate as much revenue as the ad costs
+mostly. So let's say for whatever reason, the, let's just update the quote 400 bucks. Whoops. It's
+4,000. It's too much. Even though influencers do that all the time overcharge. Now you have arbitrage.
+This is lower than the recommendation. Let's just say we accept it. We also now have payments
+through the platform. Now this is where it gets interesting and very exciting as an investor because
+we take a commission on ad spend as well. So if you want to pay directly through the platform, whether
+it's credit card, PayPal, very soon we're going to have ACH payments and direct deposit. So what this
+means is that the brand pays the influencer and we as Dreamwell, the company, we take a commission
+on, on the ad spend. When the influencer gets paid out, it's not going to show up here directly
+because it's coming from the influencers payout. There's a software side for the influencer as well,
+but basically the influencer would go, they want to get paid out. Let's just say $5,000 total of five
+campaigns. They would click, um, request, uh, withdrawal. And then we would take our between eight
+to 15%, but we start at 15%. And then we go down to 8% of their total, uh, winnings. If for some
+reason, the talent agency manager or the influencer wants to negotiate, but we're going to start at 15%
+because, um, because that's just what our fee is going to be. And it's very, very scalable.
+So this is to work with the influencer. Let's just say you pay them. The brand deal goes live. You
+could add the post here and then we can track. I already showed you the performance tab
+and experiments. Let's do drink Zuma. So this is, this is our AI landing page optimizer. And what that
+means is that our software can show different variations of the landing page based on where the
+user came from. And it can change it automatically just with a click. What that means is let's just
+say, for example, an influencer has an athlete audience, athletic audience, one in one person
+from the same ad can see this version. Another one can see that version. Another one can see this
+version, right? And it can tweak anything, anything, essentially. Let's just test anything we want on the
+page. Why, why do we do that? Because we're able to then track, unlock the secret hidden. What is this
+for? This is for students. So this is for students. Dive into the world's surprises.
+Anything, anything we want, the AI can test and see which version of the landing page has the highest
+conversion rate. So what version of this is actually generating the most money? And then the AI, this is
+automatically done. The AI will then start showing more of that version of the landing page to increase
+the, the click-through rate to conversion ratio, meaning you'll make more money as a brand because
+the AI knows what version of the landing page is generating the most money because it's going to be
+directly in the, um, in the actual performance tab of the software. And then lastly, what I'd love to show
+you is what we're going to be releasing in, in Q1 of 2024, which is dream GPT. Now this is the Holy
+Grail of the current times when it comes to UX, which is our own, our own chat bot, our own AI, where you, you
+as a brand can interact directly just from this chat and everything is done from here. So what I said is
+what influencers do you recommend for me? Right away, it gives me an influencer right here, right away. It knows
+that I'm making music or Bose headphones. This person here is looking at, uh, different gadgets, tech gadgets.
+Here you go. So perfect for Bose. And then I could say, for example, uh, let's just do that one more
+time. So recommend me influencers. I can then say, generate an outreach email for me for the first
+result ZRZ. And then the, the, the, um, the goal here is that everything can be done directly from this
+chat because the chat knows more than any of us do because the chat represents the software. It represents
+the database. It has the performance of all the campaigns. So when you log in, it would say, Hey,
+Kazzy, welcome back today. You generated 20% less than yesterday or 20% less on YouTube this week than
+last week. Would you like to see why? And then it can determine and figure out why the, the influencer
+or the brand is generating less money. These are predictive analytics and actionable insights
+based on the performance of the campaigns. So this is in my opinion, the future of where technology
+is headed. Our industry is extremely slow. Influencer marketing is very, very slow. No,
+one's barely using any AI and automation, let alone looking at it this way. I've spoken to pretty
+much all of the competitors. I have the competitor analysis sheet, which is directly in this data
+room as well. And we want to be first to market for this. So check this out. It created an email
+outreach right away. And it's personalized. We specialize in creating products for game or you specialize.
+We specialize in creating audio equipment like yourself. We'd love to discuss a partnership.
+Bam. And then I can say, send it to the influencer. So anyway, all this information is directly in the
+software. And yeah, this was 11 minutes. I hope it wasn't too long and enjoy the rest of the data
+room. If that is indeed where you are right now, I hope you become an investor and dream well and allow
+us to help brands generate as much ROI as they can and stop wasting your ad budgets with influencers.
+Thank you.

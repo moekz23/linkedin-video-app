@@ -1,0 +1,50 @@
+is a demonstration of our Dreamo platform. So as a brand user, this is our brand dashboard,
+but we'll get back to this in a second. First, we'd like to go check out the markets to see how
+much an influencer is worth. That is how much I should pay as a brand for an influencer campaign.
+We're able to see trending influencers, which ones are going up in ad value,
+which ones are going down in ad value. And then we have a list here of influencers that we
+favorited. Now we want to compare Logan Paul and Kazzy Official to see which influencer we want to
+offer a brand deal to. So let's go to the creator analytics page. Over here, we're able to compare
+different influencers to look at their ad value difference, who's worth more. We can load them up
+in the screen here. So let's do Logan Paul versus Kazzy. This is their ad value. One is worth $25,000,
+one's worth $9,500. And then this comparison chart is actually comparing deeper analytics,
+such as their audience metrics, which audience is more engaged, audience enjoyment, who's liking
+the content more in a 24-hour span, which correlates to more ROI for influencers, which we'll obviously
+be testing, which influencer has more consistent views so that as a brand, we're paying for the
+impressions and getting the impressions we're paying for. Obviously, we want to know which
+audience is more engaged as well from a comment perspective. And then let's just say we like
+Kazzy. We want to say, let's work with Kazzy on a 60-second ad, but we want to see more information
+about Kazzy. So let's go to his full profile page here. In Kazzy's full profile page,
+we have much more deeper analytics in terms of his content, the like-dislike ratio of the comments
+of the actual audience. We have the age demographic split in terms of what gender the split is per age
+category. And then we have here the cities that are viewing Kazzy's content mostly to see if it
+correlates with our primary target audience as a brand. And then the audience retention as well.
+We can see all this information for Kazzy. We're happy with Kazzy. So you know what?
+Let's do a 60-second ad. We want to create a deal here. We have the recommended price of $7,832
+through our ad pricing mechanism that we're building out. And then we have here, let's offer
+him $7,000 as a brand. So we offered him $7,000. Now let's go back to our brand dashboard. So here
+it is. Kazzy official, 60-second ad, $7,000. Proposed by me with an 88% audience match to make
+sure that we have the same primary target market. And then in the brand dashboard, we're able to see the
+total ROI from our entire experience working with DreamWall that is. And then over here,
+we're able to see more information in terms of the ad views distribution, what age is watching the ad,
+what's the gender. And then here we have more recommended influencers to work with based on
+our target demographic. Here's a live brand deal with Logan Paul. So let's go check that out.
+$27,000 brand deal. It's still up right now. It's still live on YouTube. Let's go check that out.
+So this is why all this information is for one video, one brand deal. For $27,000, it currently
+has 890,000 views. It's a 60-second ad with a 900,000 view target. Now over here, this is the
+total ROI performance. We're tracking ROI and we're tracking sales data. $23,000 in sales just from
+this ad alone, $5,000 in the last seven days. These are all the impressions, the link clicks. This is
+basically what we want as a brand. We want to see, okay, we worked with this influencer. We paid him.
+What are we getting out of him? Can we see it? So we're able to see it over here.
+Now there's 13 days left for a 30-day ad. The ad is going to stay longer than 30 days,
+which you can find it over here. This is linked directly to our platform, the video that the ad
+will be shown in. Now, if the YouTuber gets, you know, less than 50% of the views, he gets an
+insurance ad. An insurance ad is another ad that the YouTuber owes you because we're not able to get
+the target views, but that's another premium feature for the brands. And then we're able to chat
+with the influencer over here just in case we wanted to change the link to the description
+or for whatever purpose that may be. Now, as an influencer, let's just say actually as a brand,
+we want to put out an ad looking for an influencer to promote our product. So now let's put on a
+different hat. We are now an influencer. We can come into the marketplace here and we can find
+different ads that are being promoted by different brands such as Adobe or Airbnb.
+And then as an influencer, you can apply to work with these. You can check out the profile of the
+brand as well. And you can search over here to find more suitable brands for your audience as well.

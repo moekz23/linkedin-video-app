@@ -1,0 +1,57 @@
+Welcome to Dreamwell. There's a lot to cover in this product demo, so let's get right into it.
+Auth0, log in with your account.
+And the first thing we want to do is we want to name ourselves YC.
+That's our company name.
+And the first thing we want to do is input our website URL.
+So we'll go to Y Combinator, put it right there.
+And what happens is the AI analyzes your website, my website,
+and it tells you right away what the keywords are based on your website.
+So here, entrepreneurship, startup community, venture capital.
+So it read on my website. Now it's going to recommend relevant influencers right away.
+These are actually hooks to YouTube's API.
+So it's giving us relevant influencers right away.
+I want to get more information on this channel.
+So I add it to my watch list, which gives me deeper data analysis.
+So let's go look at a channel that has deeper data.
+Okay, so we go to the stock market.
+These are prices of how expensive an influencer is.
+We want to look at PewDiePie.
+So this is a stock market.
+It's essentially an ad value of how expensive his ad would cost.
+This is his audience score.
+These audience metrics that we've determined have the strongest correlation to ROI on the ad brand deal.
+And we can predict the revenue of how much he can move for our business, our product.
+So let's just say we want to work with PewDiePie.
+Let's go into our campaign section.
+Generate ad script with AI.
+So what happens is it's going to generate an ad script for the actual brand deal.
+These words are coming from historical data that we've tracked.
+These words, for example, have the highest chance of converting revenue for this actual campaign.
+And we can generate with AI the outreach email directly from the campaign itself.
+It would go directly to our Gmail account.
+Now let's go to my favorite part.
+So let's say I'm this brand here.
+I'm a drink company.
+And what I want to do is I want to personalize the experience for each visitor that comes from an influencer ad to my website.
+So let's just say I worked with PewDiePie.
+His audience is a gaming community.
+So what happens here is in real time when you land on our website due to the pixel that we attach to the customer's website,
+it changes the actual content that a user would see based on where he came from.
+So these are gamers.
+Power up your game.
+Try the latest game.
+Change your soda.
+And these are going to be based on which words and content has the highest chance of converting
+because our platform is all about converting the actual brand deal into revenue.
+What we're also adding here is the ability to put images directly from the content piece and videos on this landing page
+to increase the chances of conversion.
+Now, great.
+We did all that.
+We can A-B test the different types of landing page optimization options that we've done.
+We can come in here into the platform.
+We can track the performance.
+And we're able to actually compare.
+Okay, PewDiePie had 5,000 visitors directly from Shopify.
+We pull all this data.
+And from the pixel, $22,000 return on ad spend.
+And I hope you enjoyed the demo.

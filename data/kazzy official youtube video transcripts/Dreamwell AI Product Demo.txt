@@ -1,0 +1,45 @@
+Hey Mark, it's Kazzy, founder of Dreamwell. I'm going to show you a quick demo video on how we
+can find some of the most profitable influencers with our software with just a few clicks.
+We're going to use the home court as an example, put into the software,
+you hit analyze with AI. Our software is then going to, it's going to read your website to
+determine what kind of brand or what kind of store it is. Here it says basketball training,
+virtual competitions. Let's just click basketball training, hit apply. We can filter down if we
+want. Let's just go to price. Let's look for people that are at least 600 bucks worth. Apply
+that, hit search. We've been able to analyze tens of thousands of campaigns in terms of the performance,
+the traffic that was generated from influencers, the performance-based metrics, and then determine
+an audience score. Let's take a look at an example what that all means. So this influencer makes
+content, let's see, they have training content, they have different sports-related content. Okay,
+cool. This looks like it could be a good fit. Now, what do we want to look at here? Today's price.
+So for a 30 to 60 second ad to work with this YouTuber, we're recommending a price of 1600 bucks.
+How do we get this price? From analyzing the audience over here. So this is similar to a PER
+where we have our own score and metric. And this is constantly being tweaked. And because we track
+data constantly, we track performance data. So we're able to identify patterns in the audience
+and how they behave and attribute a weight to that formula in the overall formula. So if we said that
+this is compiled by A plus B plus C plus D plus E, these are five different formulas. These have a
+weight. So loyal views. We're looking at the people watching the content. Are they returning viewers?
+How long of the content are they watching? And are they subscribers, not subscribers? That's just
+one formula here. Now, why is that important? Because in analyzing so many campaigns, we've seen
+a pattern. And we've seen that when an influencer has a high loyal views metric or variable, that's a
+strong impact on ROI. Meaning it has a strong correlation to actually converting the audience into
+signups or purchases. Now, that's from our general model. We have a general model. We also have a
+custom model that's custom to every single and unique to every brand. Because to you or to Homecourt
+or Nike, this influencer is worth $1,600. But to Sephora, a makeup brand, he's worth less.
+So the pricing formula, the algorithm is dynamic, meaning it factors in your performance data for
+this influencer. And it's going to actually be customized based on your brand type, obviously
+to reflect the true value to your brand because it's different for other brands. And one more
+thing I'll show you very quickly. If we want to reach out to the influencer, we've automated this
+as well. It suggests email. Our AI is going to personalize a message for the influencer. Hey,
+it's going to reference his videos. They respond. They're going to quote you a price. Let's say they
+want $3,000. Our software can detect an overcharge. One of the biggest pain points in the industry
+is brands wasting money and not knowing that they're wasting money because there's no benchmark in the
+industry. We're trying to add that benchmark into this industry. The last thing I'll show you very
+quickly is how we convert the audience. And we have a landing page A-B testing optimizer. And it's
+powered by AI, which simply means when an influencer lands on this page, the AI can test different
+variations of the landing page based on where the influencer came from, looking for which version
+of the page, the actual landing page, converts higher. And we have something called a, over
+here, we have a conversion lift. So we can actually see, okay, which version return the highest ROI.
+And then the AI starts to optimize itself and show more of that version to the influencer or to the
+brand, like their audience, right? So anyway, I hope you enjoyed this demo. And I heard you were big
+into the creator economy. It'd be an absolute dream to pitch to you. I'm actually going to be in
+Dallas in two days at the game. I'm meeting another investor in Waco, Texas. So anyway, I'm happy to
+give you a full product demo or a pitch or whatever you want. And yeah, thank you.

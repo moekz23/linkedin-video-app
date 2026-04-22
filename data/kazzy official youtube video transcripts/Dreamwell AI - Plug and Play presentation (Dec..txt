@@ -1,0 +1,58 @@
+Hi, everyone. I'm Kazi, founder of DreamWell, a software that automates your influencer marketing.
+Now, if you're curious like I am, you probably wonder, why do some people put the milk before the cereal?
+Why did they ruin Game of Thrones by releasing Season 8?
+And why do most influencer campaigns fail to deliver good results?
+I can't tell you the first two answers, but I can tell you why most campaigns fail to deliver.
+Well, what we're going to do is I'm going to show you how this happens, how we solve with automation,
+and how we just landed Copy.ai, Uber, and other big brands in under 50 days of launching.
+So I was a YouTuber first with a million followers, worked with some of the largest brands in influencer marketing,
+like NordVPN and Dollar Shave Club and Red Shadow Legends.
+Our CTO, Anthony, was the staff engineer at Instacart and built their API platform at Walmart and Kroger.
+So this is how this happens.
+Traditionally, brands, they look for an influencer, they ask them how much their rate is, they pay that number,
+the brand deal goes live, and they're done.
+So here are the problems.
+Most influencers overcharge, and brands can't detect it.
+Second of all, brands are not tracking the campaigns properly, and they're wasting valuable campaign data.
+Essentially, they're working with the wrong influencers.
+I'm going to put a unicorn here because this is very important.
+It's going to come into play in about a minute.
+So that's how that happens.
+Now, here's a quick demo.
+Bear with me.
+It's going to be quick, so please try to pay attention.
+Let's pretend you're Nike and you want to find an influencer to work with.
+You put your domain.
+Our AI can then crawl the website to determine keywords based on that website in about two seconds.
+Then we have influencers who are recommended based on these keywords with the strongest audience.
+Let's look at an example of an influencer.
+We can estimate the monetary value of this influencer, $4,400, by analyzing their audience behavior data, such as the comment sentiment, how fast they're liking the comments, how much the video they're watching, to determine what the impact of revenue is from these data points.
+And we're constantly tweaking these weights, these variables, because we're analyzing campaign data.
+So instead of just talking about fluff and brand awareness, we're using real data to determine their actual value, which then helps us actually determine the amount of revenue they can generate for you because we can predict it.
+And then we can tell you if you're being overcharged or not.
+Newsflash, you probably are.
+Next, you want to work with influencers?
+We've automated that as well.
+You click a button, it'll send personalized emails to influencers to get their quotes.
+You can send it in bulk at the same time, also with the click of a button.
+All of this is directly integrated with Outlook and Gmail for a seamless integration.
+Now, to organize your campaigns, we've developed the automated influencer CRM.
+This is an actual proactive CRM, so it's not static.
+It can actually detect when an influencer is becoming too expensive to cut him before you waste all your ad spend.
+Or it'll show you when influencers are about to become very profitable to extend that campaign with them.
+Now, we've also developed the landing page A-B tester.
+These are dynamic landing pages like he was talking about.
+Our AI can change the landing page also with the same URL to see which one has the highest conversion rate.
+And the AI will actually show more of that landing page to the audience because it's tracking which one actually converts more.
+So you're probably wondering, why was there a unicorn earlier?
+Well, this unicorn represents that performance data that brands are wasting.
+What we do with this performance data is we actually funnel it back into the recommendation engines, and it gets smarter.
+It starts to understand, hey, these influencers work well with my brand, and these ones don't,
+to make better predictions and overall better return on ad spend.
+So after 50 days of launching, we've lagged over 350 influencers, reduced overall ad spend by 25%, and increased the overall ads by 32%.
+How do we work with these brands after 50 days?
+It's simple.
+They want to stop overpaying, automate their workflows, increase their ROI.
+If you're a brand, you want to get a free influencer audit, this is the slide you're going to want to take a picture of, dreamworld.ai.go.
+If you're an investor, we're raising a $3 million seed in Q1 of 2024.
+Thank you.

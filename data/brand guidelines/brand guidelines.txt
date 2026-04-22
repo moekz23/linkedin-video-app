@@ -1,0 +1,52 @@
+Tone
+Use a founder/startup-operator voice.
+That means:
+smart
+clear
+observant
+slightly punchy when appropriate
+confident without sounding theatrical
+grounded in real business signals
+
+
+What to avoid
+Avoid anything that makes the writing sound obviously AI-generated.
+Specifically avoid:
+cheesy language
+hypey startup-bro phrasing
+robotic cadence
+exaggerated drama
+fake suspense
+generic inspiration talk
+one-line spam formatting
+forced contrarianism
+cliché phrases like "game changer," "the future is here," "changing the world," or "this is huge"
+choppy micro-sentences stacked for effect
+empty hooks with no payoff
+em dashes
+
+
+Writing guidance
+Prefer natural LinkedIn rhythm over rigid copywriting formulas.
+Use concise paragraphs, but do not make every sentence its own line unless it genuinely improves readability.
+Ground the post in the facts and angle of the article.
+Pull out the most interesting signal, not just the headline.
+Be specific where possible.
+If numbers are available and meaningful, use them.
+Do not just summarize. Frame the story.
+Keep the tone human and publishable with minimal edits.
+
+
+Founderland mention
+Each post should reference Founderland naturally.
+Examples:
+Full breakdown on Founderland below.
+Covered by Founderland.
+More on Founderland.
+Founderland breaks it down here.
+Do not use the exact same closing line every time.
+Hashtags
+Include hashtags in every draft.
+Use 3 to 5 hashtags.
+Keep them relevant and readable.
+Prefer broad-but-relevant startup/business/tech tags over random niche clutter.

@@ -1,0 +1,131 @@
+Hey, Echo. I'm Kazzy, the founder of Dreamwell.
+We have a call coming up next week, but I want to show you a quick demo like you mentioned.
+It's a good idea for you to check it out just to see what to expect on our call.
+And we'll dive deeper on the call as well.
+This way you can know what questions to ask, okay?
+So it's cool, but I've been using Fodor for a while.
+I have an account, so I had to actually open Incognito just to show the URL, even though it's the same.
+But here's basically what we do.
+So we take the URL, put it onto the platform.
+Our software, our AI agents, they analyze your brand to determine what it's about.
+So in this case, obviously, it's going to be about photo editing.
+So we're going to have, there it is, photo editing.
+Our AI describes these words on its own.
+We can do photography tips, maybe not.
+Photo editing, yes.
+Design tool, let's just do photo.
+AI photo editing is another good one.
+We could suggest more if we want more.
+But I want to go more towards the AI and the photo editing keywords.
+So in this case, we're connected to YouTube, Instagram, and TikTok.
+I think for you, YouTube is great.
+And TikTok is an amazing one as well.
+So, okay.
+We've been able to track thousands of campaigns from influencers because of our first-party tracking pixel.
+So I have to actually open non-incognito, so it'll be here.
+So we can track the campaigns because of the tracking pixel.
+So we've been able to analyze thousands and thousands of campaigns.
+You'd be able to see all your campaigns as well that are like clicks, visitors, signups, registered accounts, and then revenue if they convert into paid customers.
+The point is, is that we've analyzed thousands of campaigns.
+We've analyzed the revenue.
+And we looked at the most successful campaigns from influencers.
+And we analyzed the audience.
+How did the audience behave on the most successful campaigns?
+Like how did they like, how did they comment?
+How fast did they watch the video, right?
+I'll show you one example here.
+We look at things like how this is the AI summaries.
+So it explains what the channel is about very quickly.
+And then you can come down here and take a look.
+Seems like it's accurate.
+Now, we've been able to like analyze the audience to determine the ad value.
+How expensive a recommended price is for this creator, right?
+So they get 30,000 views per video.
+And that's almost a $30 CPM that we've given him.
+Why?
+Because as I mentioned, we've analyzed so many campaigns.
+We've built our own machine learning prediction model and pricing model.
+And that is based on six additional formulas.
+This whole thing here.
+One, two, three, four, five.
+And then the real performance data that we track.
+All of it gets fed into our AI engine.
+And it keeps learning.
+It gets smarter because it starts to understand,
+oh, this type of influencer does very well for FOTOR.
+I'm not sure how to say it.
+I'm happy we get to do a call so you can finally explain to me how to say the name of the brand.
+But the AI starts to learn.
+And this changes automatically.
+Because of why?
+Because the tracking pixel.
+All of it is tracked and funneled back into the AI engine, right?
+So let's say you want to work with, I'll even show you one more example.
+Let's go to, who do we want to look at?
+Let's just go to the first one.
+The first one.
+Okay.
+Pro photo editing.
+Seems perfect.
+Great, great fit.
+Again.
+So we want to reach out to them.
+Okay.
+You hit campaign.
+It's all about automating your manual tasks.
+Contact.
+Suggest email.
+And that's it.
+The software not only is going to contact him on your behalf.
+Because we're connected to Gmail.
+And we can do Outlook as well.
+But it's going to auto-personalize the message as well.
+So it's actually going to talk about,
+it's going to talk about the edit email look.
+I'm impressed by your content,
+especially the focus on Lightroom tutorials and photo editing tips.
+So it can actually personalize the email based on what the content is.
+Because it's the agent that does it.
+Then, let's say they respond.
+They say, hey, I want to charge you $4,000.
+This is where we save a lot of money for our customers.
+A lot of money.
+The software is going to detect when you're getting overcharged.
+And it's going to flag you automatically on its own.
+It'll say, hey, Echo, this person is asking for 3,000% higher.
+than the recommended price of $100.
+So a lot of times, our customers, what they do is they literally do this.
+They send it to the manager of the influencer or the influencer themselves.
+And they just say, hey, you're charging us way too much based on a pricing tool I have.
+It's telling me you're worth $20 CPM or $100 in 27.
+Explain to me why you're worth 3,000% higher.
+And when you send that to the influencer or the manager, a lot of times you catch them trying to be just predatory pricing.
+They overcharge like crazy to rip off brands.
+And I don't like that because I used to be an influencer and a manager.
+I have half a million subscribers on YouTube.
+And I've managed some of the biggest creators in the industry.
+So I don't like when brands or when influencers, especially managers, they screw over brands all the time.
+We see it all the time.
+So we built this to expose bad agencies and bad influencers.
+And this is what you'd be able to utilize as well.
+And if you want to pay in the platform, we can also do that for you as well.
+We were connected to PayPal to connect and pay the influencer directly or credit card for Stripe if you want to do that.
+If you have problems or trouble paying influencers, we can help with that as well.
+We've also got, yeah, I'll leave some of the demo for our call because I would love to show you TikTok virality scores.
+We can predict when a TikToker will go viral and you don't even have to pay a lot of money to do so.
+So I'll save that for you.
+We have experiments where we can change the landing page.
+We can test different versions of the landing page to see which one has a higher conversion rate for you all through AI as well.
+It will change the actual text on its own just from the tracking pixel.
+So I'll show all of that to you on the call.
+And, yeah, I hope this was at least a little informative before our call.
+But I'd love to work with you guys.
+I've been using your tool for a while now, and this is amazing that we get to be connected.
+So I would be your account manager.
+I'm the founder of the company, but I would absolutely be your account manager the whole time
+because I would take great, great responsibility and pride in making sure that you guys grow your influencer strategy across the board.
+So, Echo, thank you.
+I'm really looking forward to our call.
+And if you have any questions, obviously write down any questions, and we'll get a deeper dive into the product.
+Thank you.
+Thank you.

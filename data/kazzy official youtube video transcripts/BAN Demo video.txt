@@ -1,0 +1,99 @@
+Hey Baylor Angel Network. You probably know who I am because I'm probably with you in
+person. So I'm going to show you a demo on our product using Power Heal Wounds as an
+example. I believe this is Mike's company. So Mike, here we go. You take the URL, put
+it into the software and analyze with AI. Our software is going to read your website
+to determine keywords that represents your brand. In this case, we've got wound care
+tips, fast healing remedies, right? Antibacterial bandages. Now here's the thing.
+We can look for influencers that make that kind of content, but we actually don't need to
+look for creators that make content on fast healing remedies. I mean, we could, but I think
+because of the fact your product is good for athletic people, active people, we can actually
+add our own keywords in here. Let's just do hiking, for example. And we can even try YouTube,
+TikTok, and Instagram. Let's just do TikTok for now. Let's do hiking. Let's try that out.
+So we hit search. Cool. Now what's happening is our software is looking for influencers that
+make that kind of content on TikTok. But not only that, we are looking for influencers based
+on an audience score that we've created, meaning we're analyzing the audiences of the influencers
+right now as it's searching. And here we go. So let's just look at the first example and
+I'll explain what the audience score is because this is what really makes us, differentiates
+us here. Or let's go to the third one here. This one has a hiking image. So let's just try
+that one. Sorry. So, so over here, what we're looking at, the AI is telling us content, outdoor
+adventures, camping, hikes, nature. Sweet. This looks pretty good. Now what we want to look
+at is today's price. That is the estimated value of the creator to pay him for a TikTok video
+ad. So 460 bucks. Now the big question is how do we determine this? Well, by analyzing
+their audience. And here's what, here's what that looks like. They have 56,000 views on
+average. That's the geometric mean, right? What this does, this audience score, it's derived
+of five different formulas. So this is the pricing formula made up of five other formulas. So loyal
+views, for example, I'll just give one example is the people that are watching the viewers,
+are they actual followers? Are they repeat followers? Are they new people? How long of
+the video are they watching? Is it two seconds, 2%? Is it a hundred percent? Why does that matter?
+Because we've analyzed tens of thousands of campaigns, meaning we've analyzed the, the revenue
+generated from influencers, the clicks, the traffic for millions and millions of dollars. We've
+been able to track with our custom tracking pixel. A tracking pixel is our way of
+of tracking revenue and traffic and performance from influencers for our customers. And we've
+been able to create our own machine learning general model. This model allows us to see the
+impact of the audience data on the revenue. In a simple way, we want to see, is there an actual
+correlation with how the audience behaves with the actual conversion and the performance of the
+influencer? Now the beauty is that, or my favorite part, is that our model is training itself
+and it's getting smarter over time because it's able to analyze the data itself and start to find
+learnings on its own. So it knows, okay, for Mike's brand, for power wound heal, or sorry, for power
+heal wounds, uh, influencers that have this metric is high, has a high impact on, on ROI. So what happens
+is this changes, the weight changes. It's not just 20%, 20%, 20, 20, 20, 20. This one might go up to 39%
+on its own because the software is starting to learn. Oh, okay. This type of influencer and this type of
+audience behavior actually impacts the performance of the creator for this kind of brand. But for Nike or
+Sephora makeup, maybe that doesn't affect it. So the, the, the model, so you have your own model. Every
+customer has their own model. And when I say model, it's a machine learning model. So there's a general model
+and a custom model. You would have your own model because for you, the influencer value is different than for
+Sephora or a gaming company. Now I would say, I would say probably the top value we're seeing in the
+software is virality predicting. What is that? Well, let's just, okay, we can, we can not even factor
+this anomaly. Let's just look here and see what we've got. We're trying to help you brands hit these
+spikes in viewership. 1.8 million views, 200,000, 600,000. The average, remember the average is 56,000.
+Now, if you were to pay for this many views, you pay maybe 500 bucks. What we're trying to do,
+and we've been helping brands do is hit these spikes, 1.8 million, 200,000, 300,000, but they're
+not paying that amount because if you were to pay for 2 million views, you're paying about 5,000,
+6,000, 8,000, $10,000, right? Naturally, because they're paying for more eyeballs. But what we've been
+able to do is create a predictability score or a virality prediction, which means we're trying to look
+for these spikes. So we want you to get this many views and pay for that many views. So this is,
+I believe, I would say the most value we're seeing for our customers. Naturally, it's by design,
+right? We're looking for these crazy spikes. So if we look at this influencer, this is an amazing
+example. She averages 13,000 views, which might sound crazy because she's got 2 million here,
+2 million there. But if you look, 1,000, 2,000, here 340,000. She just posted 500 views.
+So this is TikTok. TikTok is so viral and all over the place, the viewership variants,
+that rather than just not work with her, no, we're like, hey, let's look for someone that
+might take low money. This is a perfect channel, by the way, 20,000 followers, which means that her
+ego, so her sense of perceived value is low. She doesn't have a lot of followers, but she's getting
+these insane viewership spikes. So this is the exact kind of brand we want, the influencer we want to
+work with. Low followers, low average views, super high ability to go extremely viral. So if we were
+to get her for two, three, even $1,000 and she hit these numbers, this is where we're able to see a
+lot of arbitrage for our customers. So that's another part of the product. I'll quickly wrap up. If we
+want to reach out to the influencer, we've automated that process. You hit suggest email. Our AI is going to
+type its own email and it's going to personalize the email for each influencer by discussing their
+content, right? You send it to the influencer. Let's just do a test. So it doesn't actually send,
+create email. Sweet, that sends off. And the last part I want to show is our landing page A-B testing
+optimization. Oh, that's a very complicated way of saying we can test the landing page.
+The AI can test the landing page and see which version converts the most and show that version
+more. So what that really means is whenever, let's say there's a thousand people coming to this page
+from the same video, those thousand people are not necessarily seeing the same page. They won't.
+The first 10%, so the first hundred clicks might see a version. The next hundred clicks might see
+another version. The third tier. So the third hundred clicks might see a different version.
+The AI then learns and says, oh, okay. It checks for the conversion lift. What was the actual conversion
+lift from showing this variation of the page versus the other? And it'll actually start to show more of
+that one because the AI is optimizing itself. So this can change. The image can be on the right side.
+This can be here. Now this perfectly plugs in with the influencer marketing operation. However,
+as part of our strategy to expand into different markets, this is an entire different market. The
+total addressable market for just landing page and A-B testing is $10 billion and growing rapidly.
+So what we believe is that we can penetrate this market from cross-selling to our influencer marketing
+customers because they're already on the product and it's just another addition. This is the bottom of
+the marketing funnel, right? It's like, hey, we're already finding your influencers. We're reaching out.
+We're predicting ROI. We're tracking it. Now let's try to optimize the conversion. We already have the
+whole thing built for you. Now it's a simple, would you like to literally increase your revenue? We believe
+the theory, our theory is that the answer is going to be yes, we would like to increase revenue. So we would
+cross sell this into our customer base. However, this is also its own product line. There are companies that
+exist that just do this type of marketing. There's not too many of them, but they exist,
+which is great for us because that means we can sell this as its own product, which is part of our
+strategy. We plan on deploying this at the end of the year and early next year with its own sales team
+so that we're able to have multiple products. And the comp, the comparison company for us is HubSpot.
+HubSpot has different modules, sales, CRM, service hub, marketing hub. And for us,
+we would have influencer marketing, landing page optimization, marketing analytics. Again, it digs in
+more into the product or into the deck. But yeah, essentially this is the product. This is the demo.
+There's a lot more to it. We have agents that can automate everything that you just saw. I'm going to wrap
+it up here. I don't even know if I have enough time to show all of this, but if not, I'm going to send it
+over to whoever wants to watch this. And yeah, please fund me. I'm kidding. Thank you.
